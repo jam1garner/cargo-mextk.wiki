@@ -1,5 +1,11 @@
 Welcome to the cargo-mextk wiki!
 
+Table of Contents:
+
+1. [Installation](https://github.com/jam1garner/cargo-mextk/wiki/Installation)
+2. [Getting Started](https://github.com/jam1garner/cargo-mextk/wiki/Getting-Started)
+3. [Testing Mods](https://github.com/jam1garner/cargo-mextk/wiki/Testing-Mods)
+
 Basic usage:
 
 ```
